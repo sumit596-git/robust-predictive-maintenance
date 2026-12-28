@@ -1,5 +1,7 @@
 # Robust Predictive Maintenance
+## Live Demo
 
+[Open the Predictive Maintenance App](https://robust-predictive-maintenance-fbkpoozjbn2jnjua5mma5d.streamlit.app/)
 ## Project Overview
 
 An end-to-end machine learning project designed to predict
